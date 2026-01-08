@@ -1,0 +1,244 @@
+PRIVACY POLICY FOR DUALSIM TONES
+
+Last Updated: January 7, 2026
+
+OVERVIEW
+
+DualSim Tones is a local Android application that allows users to set different
+ringtones for each SIM card on dual-SIM devices. The app is available as a trial
+version with the option to purchase the full version. This privacy policy explains
+what data the app accesses and how it is used.
+
+DEVELOPER INFORMATION
+
+Developer: KCL Software
+Email: kcl.software@gmail.com
+Application ID: com.KCLsoftware.dualsimtones
+
+DATA COLLECTION AND USAGE
+
+What Data is Accessed:
+
+DualSim Tones accesses the following information on your device:
+
+1. Phone State - To detect incoming calls and determine which SIM card is
+   receiving the call
+2. Call Log - Required by Android for receiving phone state change notifications
+3. Phone Numbers - To display SIM card information in the app interface
+4. SIM Card Information - To identify and differentiate between SIM cards
+
+How Data is Used:
+
+All data accessed by DualSim Tones is used exclusively for the following purposes:
+
+- Detecting incoming calls - To know when to play a ringtone
+- Identifying the SIM card - To determine which custom ringtone to play
+- Displaying SIM information - To help you configure settings for the correct SIM card
+
+Data Storage:
+
+- All settings and preferences are stored locally on your device only
+- Your ringtone selections are saved in your device's local storage
+- NO data is stored on external servers
+- NO data is backed up to cloud services
+- NO data is transmitted to the developer or any third parties
+
+Data Transmission:
+
+DualSim Tones DOES NOT:
+
+- Transmit any phone state or call data to remote servers
+- Send any personal information over the internet
+- Upload or sync any SIM or call data
+- Share data with third parties
+- Contain any analytics or tracking services
+- Use advertising networks or collect advertising identifiers
+
+The app operates entirely offline for its core functionality and does not require
+an internet connection to monitor calls or play ringtones.
+
+PAYMENT AND BILLING INFORMATION
+
+DualSim Tones offers a trial version with the option to purchase the full version.
+
+Payment Processing:
+- All payment transactions are handled exclusively by Google Play Store
+- The app uses Google Play's In-App Billing API
+- We do NOT collect, store, or have access to your payment information
+  (credit card numbers, billing addresses, etc.)
+- Google Play handles all payment processing securely according to their
+  privacy policy
+
+Purchase Verification:
+- The app only checks your purchase status through Google Play's API to verify
+  if you have unlocked the full version
+- No personal or payment information is transmitted to us
+- Purchase verification is done locally on your device
+
+Trial Version:
+- 14-day trial period with full functionality
+- The trial version has the same privacy protections as the full version
+- Your usage of the trial version does not affect your privacy
+- No additional data is collected during the trial period
+
+PERMISSIONS EXPLAINED
+
+The app requires the following Android permissions:
+
+- READ_PHONE_STATE - Required to monitor incoming calls and access SIM card
+  information. This permission is essential for detecting which SIM receives calls.
+
+- READ_CALL_LOG - Required by Android API to receive phone state broadcasts.
+  The app does NOT read or store your call history.
+
+- READ_PHONE_NUMBERS - To display SIM phone numbers in the app interface so
+  you can identify which SIM you're configuring.
+
+- FOREGROUND_SERVICE - To run a background service that monitors calls. This
+  ensures the app can detect incoming calls and play custom ringtones.
+
+- FOREGROUND_SERVICE_SPECIAL_USE - Required for the call monitoring service
+  to function properly on Android 14 and above.
+
+- POST_NOTIFICATIONS - To show the foreground service notification (Android 13+).
+  This notification indicates the app is actively monitoring for calls.
+
+- RECEIVE_BOOT_COMPLETED - To automatically start monitoring after device reboot,
+  ensuring your custom ringtones work immediately after boot.
+
+All permissions are used solely for the app's core functionality of playing custom
+ringtones for different SIM cards. No data accessed through these permissions is
+transmitted off your device.
+
+DATA SECURITY
+
+- All app data is stored in Android's secure app-specific storage
+- Data is protected by Android's application sandbox
+- No external servers or databases are used
+- Your data is only accessible to this app on your device
+
+YOUR RIGHTS
+
+Since all data remains on your device:
+
+- You have complete control over your data
+- You can revoke permissions at any time through Android settings
+- Uninstalling the app removes all associated data permanently
+- No data needs to be requested or deleted from external servers
+- You can clear app data through Android settings at any time
+
+CHILDREN'S PRIVACY
+
+DualSim Tones does not knowingly collect data from children under 13. The app is
+designed for general use and does not target children. Since no data is transmitted
+off the device, there are no special concerns regarding children's privacy.
+
+THIRD-PARTY SERVICES
+
+The app uses the following third-party service:
+
+- Google Play Billing - For processing in-app purchases. Google Play's privacy
+  policy applies to payment transactions. No payment data is shared with the
+  app developer.
+
+The app does NOT use:
+- Analytics services
+- Crash reporting services
+- Advertising networks
+- Social media integrations
+- Cloud storage services
+- Any other third-party data collection services
+
+CHANGES TO THIS POLICY
+
+We may update this privacy policy from time to time. Changes will be reflected
+in the app and in this document with an updated "Last Updated" date. Continued
+use of the app after changes constitutes acceptance of the updated policy.
+
+REFUNDS AND CANCELLATIONS
+
+All purchases are one-time payments (not subscriptions) and are handled through
+Google Play Store. Refunds are subject to Google Play's refund policy. For refund
+requests, please contact us at kcl.software@gmail.com within the refund period
+specified by Google Play (typically 48 hours for digital content).
+
+TERMS OF SERVICE
+
+By using DualSim Tones, you agree to the following terms:
+
+1. License: The app is licensed, not sold. You receive a non-transferable,
+   non-exclusive license to use the software on your personal devices.
+
+2. Trial Period: The trial version provides full functionality for 14 days.
+   After the trial expires, you must purchase the full version to continue using
+   the app.
+
+3. Usage: The app is intended for personal, non-commercial use on dual-SIM
+   Android devices running Android 12 (API 31) or higher.
+
+4. No Warranty: The app is provided "as is" without warranties of any kind,
+   express or implied, including but not limited to warranties of merchantability
+   or fitness for a particular purpose.
+
+5. Limitation of Liability: We are not responsible for any damages, including
+   missed calls or incorrect ringtone playback, arising from use of the app.
+
+6. Compliance: You agree to use the app in compliance with all applicable laws
+   and regulations in your jurisdiction.
+
+7. Termination: We reserve the right to terminate your license if you violate
+   these terms.
+
+CONTACT INFORMATION
+
+If you have questions or concerns about this privacy policy, refunds, or terms
+of service, please contact:
+
+Developer: KCL Software
+Email: kcl.software@gmail.com
+Support: For technical support, privacy inquiries, or refund requests, email us
+at the address above
+
+We aim to respond to all inquiries within 48 hours.
+
+COMPLIANCE
+
+This app complies with:
+- Google Play Store Developer Program Policies
+- Android permissions best practices
+- Data minimization principles
+- GDPR requirements (no personal data collection)
+- California Consumer Privacy Act (CCPA) - no personal data sale
+
+GDPR COMPLIANCE
+
+For users in the European Economic Area (EEA):
+- No personal data is collected or processed
+- No data is transferred outside your device
+- Your data remains under your complete control
+- You can delete all app data by uninstalling the app
+
+CALIFORNIA PRIVACY RIGHTS
+
+For California residents:
+- We do not sell personal information
+- We do not share personal information with third parties for marketing purposes
+- No personal information is collected that would require disclosure under CCPA
+
+DATA RETENTION
+
+Since all data is stored locally on your device:
+- Data is retained only as long as the app is installed
+- You can clear app data at any time through Android settings
+- Uninstalling the app permanently deletes all associated data
+- No data is retained on external servers
+
+SUMMARY
+
+DualSim Tones accesses phone and SIM information solely to provide custom ringtone
+functionality for dual-SIM devices. All data stays on your device and nothing is
+transmitted, collected, or shared. Payment processing is handled securely by Google
+Play Store, and we never have access to your payment information. The app operates
+completely offline for its core features.
+
+This privacy policy is effective as of January 7, 2026.
